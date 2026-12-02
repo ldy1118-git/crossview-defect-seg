@@ -1,7 +1,7 @@
 # 소량 데이터 산업 결함 분할에서 다른 촬영 구도 데이터 활용과 증강의 효과 비교
 
 **Cross-View Data Reuse versus Augmentation for Small-Data Industrial Defect Segmentation**
-임대윤(1저자) · 장준원 · 안홍렬(교신) — KSC 2026 (한국정보과학회), DS-DAY 2026 우수상
+임대윤(1저자) · 장준원 · 안홍렬(교신) — KSC 2026 (한국정보과학회), 교내 공모전(DS-DAY 2026) 우수상
 
 📄 [논문](paper/KSC2026_crossview_paper.pdf) · 🖼 [포스터](paper/KSC2026_crossview_poster.pdf)
 
