@@ -1,0 +1,17 @@
+﻿단위,파일,덩어리,사유 (출처: work/yang_jinwoo/데이터셋_정제/제거_매니페스트.csv · 2026-09-27 양진우 육안 판정)
+Cable-break-C,000100.jpg,g002,000069.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-break-D,000090.jpg,g001,000050.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-A,000018.jpg,g002,000017.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-A,000086.jpg,g001,000065.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-A,000103.jpg,g001,000065.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-A,000163.jpg,g003,000063.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-B,000079.jpg,g001,000049.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-B,000108.jpg,g001,000049.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-B,000143.jpg,g005,000085.jpg 와 중복(가) — 파일명이 늦어 제외
+Cable-thunderbolt-B,000166.jpg,g007,000128.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-A,000008.jpg,g001,000001.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-A,000046.jpg,g002,000010.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-A,000048.jpg,g004,000027.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-A,000049.jpg,g003,000023.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-B,000045.jpg,g001,000028.jpg 와 중복(가) — 파일명이 늦어 제외
+Electronics-damage-B,000065.jpg,g001,000028.jpg 와 중복(가) — 파일명이 늦어 제외

@@ -1,0 +1,8 @@
+쌍,사전학습 단위,사전학습 범위,목표 단위,비고
+Casting-Inclusoes_rev,Casting-Inclusoes-C-1,전부,Casting-Inclusoes-A,pairs.csv 의 반대 방향
+Cable-break_C-A,Cable-break-C,전부,Cable-break-A,반대 방향. 목표 A 는 35장 전부 (반으로 가르지 않는다)
+Cable-break_D-A,Cable-break-D,전부,Cable-break-A,반대 방향. 목표 A 의 분할은 위 쌍과 같다
+Cable-thunderbolt_rev,Cable-thunderbolt-A,전부,Cable-thunderbolt-B,pairs.csv 의 반대 방향
+Console-Scratch_rev,Console-Scratch-A,전부,Console-Scratch-B,pairs.csv 의 반대 방향
+Lens-Tear_rev,Lens-Tear-B,전부,Lens-Tear-A,pairs.csv 의 반대 방향
+Wood-impurities_rev,Wood-impurities-B,전부,Wood-impurities-A,pairs.csv 의 반대 방향

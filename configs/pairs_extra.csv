@@ -1,0 +1,7 @@
+쌍,사전학습 단위,사전학습 범위,목표 단위,비고
+Cable-thunderbolt,Cable-thunderbolt-B,전부,Cable-thunderbolt-A,pairs.csv 와 같은 쌍. 회차 4~6 추가 (2026-10-12)
+Wood-impurities,Wood-impurities-A,전부,Wood-impurities-B,위와 같음
+Cable-break_C-A,Cable-break-C,전부,Cable-break-A,pairs_reverse.csv 와 같은 쌍. 회차 4~6 추가 (2026-10-12)
+Cable-break_D-A,Cable-break-D,전부,Cable-break-A,위와 같음
+Cable-thunderbolt_rev,Cable-thunderbolt-A,전부,Cable-thunderbolt-B,위와 같음
+Wood-impurities_rev,Wood-impurities-B,전부,Wood-impurities-A,위와 같음

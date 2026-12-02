@@ -1,0 +1,4 @@
+쌍,사전학습 단위,사전학습 범위,목표 단위,비고
+Cable-break_C-A,Cable-break-C,전부,Cable-break-A,2026-10-15 분할 다시 만듦 — 같은 장면 사진을 학습 · 평가 한쪽에 둔다 (keep_together_20261015.csv)
+Cable-break_D-A,Cable-break-D,전부,Cable-break-A,위와 같음
+Cable-thunderbolt_rev,Cable-thunderbolt-A,전부,Cable-thunderbolt-B,위와 같음
