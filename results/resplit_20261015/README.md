@@ -14,7 +14,7 @@
 | Cable-break_C-A, Cable-break_D-A | Cable-break-A | 2, 2, 2, 2, 0, 1 |
 | Cable-thunderbolt_rev | Cable-thunderbolt-B | 1, 1, 1, 1, 1, 0 |
 
-## 바꾼 내용 (임대윤 결정: 이미지는 빼지 않고, 같은 장면 그룹은 학습과 평가 중 한쪽에만 둔다)
+## 바꾼 내용 (이미지는 빼지 않고, 같은 장면 그룹은 학습과 평가 중 한쪽에만 둔다)
 
 - 그룹: `configs/keep_together_20261015.csv`. 장준원이 정리한 목록과 논문 ①(같은 프로젝트의 다른 논문)의 중복 목록(`configs/excluded_images.csv`)을 합쳤다. 한 목록에서 A=B이고 다른 목록에서 B=C이면 셋을 한 그룹으로 보았고, 이미 뺀 이미지는 제외했다
 - 분할: `03_data/pose_transfer/splits_resplit20261015/` (반복 1~6). 만든 명령:
