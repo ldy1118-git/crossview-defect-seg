@@ -1,5 +1,5 @@
 #!/bin/bash
-# 2026-10-16 00:5x 임대윤 승인: GPU 0~7 전부 사용. chain_20261015b/c 와 같은 순서를 8장으로 돌린다.
+# 2026-10-16 00:5x: GPU 0~7 전부 사용. chain_20261015b/c 와 같은 순서를 8장으로 돌린다.
 # 조건 4·5(세 쌍 제외) -> 회차 4~6(세 쌍 제외) -> 세 쌍 · Cable-break_A-C R2 새 분할 6조건. 끊긴 실행은 driver.py 가 다시 돌린다.
 cd /data/project/2026summer/defect-seg-benchmark/04_experiments/pose_transfer
 G=0,1,2,3,4,5,6,7

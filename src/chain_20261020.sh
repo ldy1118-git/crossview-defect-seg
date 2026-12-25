@@ -1,10 +1,10 @@
 #!/bin/bash
-# 추가 실험 두 개를 시험 → 확인 → 본 실행 순으로 잇는다. 2026-10-20 임대윤 승인 ("시험부터 본 실행까지 진행해줘", GPU 0~3번).
+# 추가 실험 두 개를 시험 → 확인 → 본 실행 순으로 잇는다. 2026-10-20, GPU 0~3번.
 # 계획: docs/추가실험계획_2026-10-20.md
 #   1. 시험: 1순위(aug_all) Wood-impurities 회차 1 의 세 조건 18번 (GPU 0,1) · 2순위(long3000) Wood-impurities 회차 1 의 c1 6번 (GPU 2,3)
 #   2. 확인 (src/check_smoke_20261020.py). 이상하면 여기서 멈춘다
 #   3. 1순위 본 실행 972번 → 끝나면 2순위 본 실행 432번 (GPU 0,1,2,3)
-# 창(Claude 세션)과 떨어져 돌도록 setsid 로 띄운다. 기록은 results/chain_20261020.log
+# 터미널을 닫아도 계속 돌도록 setsid 로 띄운다. 기록은 results/chain_20261020.log
 # 끊겼으면 같은 명령으로 다시 띄우면 된다 (driver 가 끝난 실행은 건너뛰고 끊긴 실행은 다시 돌린다)
 #     setsid -f nohup bash src/chain_20261020.sh > /dev/null 2>&1
 cd /data/project/2026summer/defect-seg-benchmark/04_experiments/pose_transfer

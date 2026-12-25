@@ -1,17 +1,17 @@
-# 논문 그림 2(조건 도식) — 2026-10-26 판. make_fig2_1024.py (single, 임대윤 선택판)에서 글자만 바꿨다. 교수님 v4 수정 코멘트 60차:
+# 논문 그림 2(조건 도식) — 2026-10-26 판. make_fig2_1024.py (single 판)에서 글자만 바꿨다. 바꾼 것:
 #   · 왼쪽 열 머리 "조건" -> "실험", 평가 상자 "(모든 조건 공통)" -> "(모든 실험 공통)"
 #   python make_fig2_1026.py <그림 폴더>     -> <그림 폴더>/그림2_조건도식_1026.png  (화살표는 single 고정)
 # 아래는 1024 판의 설명이다.
-# 논문 그림 2(조건 도식) — 2026-10-24 임대윤 요청 판. make_fig2_1021.py 에서 바꾼 것:
+# 논문 그림 2(조건 도식) — 2026-10-24 판. make_fig2_1021.py 에서 바꾼 것:
 #   · 사전 학습 칸의 블록 길이를 같게: "A 전체" 와 "A 전체 + 증강" 이 같은 가로 길이 (PRE_W)
 #     본 학습 칸도 같은 규칙으로 맞췄다: 한 덩어리 블록은 UNIT, 두 덩어리(+ B 5장 · + 증강)는 2 × UNIT
-#   · 칸을 셋으로: 사전 학습 | 본 학습 | 평가. 평가 칸은 여덟 조건을 덮는 점선 네모 하나에, 교수님 v2 그림 2(r_4_fig2_conditions.png)의 평가 상자 글을 옮겼다
+#   · 칸을 셋으로: 사전 학습 | 본 학습 | 평가. 평가 칸은 여덟 조건을 덮는 점선 네모 하나에, v2 그림 2(r_4_fig2_conditions.png)의 평가 상자 글을 옮겼다
 #     ("6개 모델을 각각 학습한 뒤 B 평가용 이미지로 mask AP 측정 (모든 조건 공통)"). v2 처럼 줄마다 본 학습 블록 끝에서 평가 상자로 점선 화살표
-#     (교수님 규칙은 화살표 '기호를 글자처럼' 쓰지 말라는 것. 도식의 연결 화살표는 교수님 v2 그림에도 있다)
+#     (글 안에서는 화살표 기호를 글자처럼 쓰지 않는다. 도식의 연결 화살표는 v2 그림에도 있다)
 #   · 칸 제목(사전 학습 · 본 학습 · 평가)은 각 칸의 가운데에 놓는다
 #   · 그림 아래의 "평가: 모든 조건에서 같은 B 평가용 이미지 …" 줄은 뺐다 (평가 칸이 대신한다)
 #   python make_fig2_1024.py <그림 폴더> [each|aligned|single]     -> <그림 폴더>/그림2_조건도식_1024[_aligned|_single].png
-#   화살표 방식 (2026-10-24 비교용): each = 줄마다 블록 끝에서 · aligned = 줄마다 같은 세로 위치에서 · single = 큰 화살표 하나 (임대윤 선택)
+#   화살표 방식 (2026-10-24 비교용): each = 줄마다 블록 끝에서 · aligned = 줄마다 같은 세로 위치에서 · single = 큰 화살표 하나 (최종 선택)
 # 색은 1021 판과 같다: A 남색 · B 주황 · 증강 보라. 화살표 없음. 글자 8 pt 이상.
 import os
 import sys
@@ -24,7 +24,7 @@ from matplotlib import font_manager as fm
 from matplotlib.patches import FancyBboxPatch
 
 OUT = sys.argv[1]
-MODE = 'single'                       # 1026: 임대윤이 고른 큰 화살표 판으로 고정
+MODE = 'single'                       # 1026: 큰 화살표 판으로 고정
 assert MODE in ('each', 'aligned', 'single')
 FONT = [f.fname for f in fm.fontManager.ttflist if 'Noto Sans CJK' in f.name][0]
 fm.fontManager.addfont(FONT)

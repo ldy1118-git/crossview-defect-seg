@@ -1,5 +1,5 @@
 #!/bin/bash
-# 2026-10-15 저녁 임대윤 결정: 같은 장면 사진이 학습 · 평가로 갈린 세 쌍(Cable-break C-A · D-A · thunderbolt 반대)은
+# 2026-10-15 저녁: 같은 장면 사진이 학습 · 평가로 갈린 세 쌍(Cable-break C-A · D-A · thunderbolt 반대)은
 # 분할을 다시 만들어 돌린다. 그 전에 나머지 쌍부터 돌린다. (앞의 chain_20261015.sh 를 대신한다)
 # 앞 체인이 띄운 실행이 끝날 때까지 기다린 뒤 시작한다 (GPU 하나에 하나를 지키려고).
 cd /data/project/2026summer/defect-seg-benchmark/04_experiments/pose_transfer

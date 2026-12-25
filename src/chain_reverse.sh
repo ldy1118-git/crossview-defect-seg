@@ -1,5 +1,5 @@
 #!/bin/bash
-# 정방향 본 실험(driver_main.out)이 끝나면 반대 방향을 이어서 돌린다 (2026-10-07 임대윤 승인).
+# 정방향 본 실험(driver_main.out)이 끝나면 반대 방향을 이어서 돌린다 (2026-10-07).
 # 쓰는 GPU 는 정방향과 같은 0~7. GPU 마다 한 번에 하나.
 cd /data/project/2026summer/defect-seg-benchmark/04_experiments/pose_transfer
 F=results/main_1333_20261007/driver_main.out

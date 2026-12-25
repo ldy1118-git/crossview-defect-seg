@@ -49,7 +49,7 @@ PAIRS = [  # (쌍 이름, 구도 X, 구도 Y, 비고)
     ("Console-Scratch", "Console-Scratch-A", "Console-Scratch-B", ""),
     ("Electronics-damage", "Electronics-damage-A", "Electronics-damage-B", ""),
     ("Lens-Tear", "Lens-Tear-A", "Lens-Tear-B", ""),
-    ("Wood-impurities", "Wood-impurities-A", "Wood-impurities-B", "06 번 65장을 나눔. B = 측면시점 10장 (2026-10-07 임대윤 판정)"),
+    ("Wood-impurities", "Wood-impurities-A", "Wood-impurities-B", "06 번 65장을 나눔. B = 측면시점 10장 (2026-10-07 육안 판정)"),
 ]
 
 

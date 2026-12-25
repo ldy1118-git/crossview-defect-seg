@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """YOLO11-seg 를 실행 묶음 하나에서 돌린다 (구도 전이 실험용 · env/pilot_modern).
 
-출처: work/yang_jinwoo/선별실험_20260927/run_modern.py 를 2026-10-07 에 복사해 고쳤다 (임대윤 승인).
+출처: work/yang_jinwoo/선별실험_20260927/run_modern.py 를 2026-10-07 에 복사해 고쳤다.
 학습 조건(YOLO11n-seg · batch 1 · 긴 변 640 · AdamW lr 1e-4 고정 · 워밍업과 증강 없음 · 여러 조각 라벨은 이어서 하나로)은 원본 그대로다.
 고친 것
   · 데이터·결과 폴더의 뿌리를 results/main_1333_20261007 로

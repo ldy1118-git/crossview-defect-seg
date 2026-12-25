@@ -8,10 +8,10 @@
 #   3. c2a_aug (회의에서 요청하지 않음)
 #   4. 학습 횟수 3,000회 (회의에서 요청하지 않음)
 # GPU 는 아래 G 에 적은 것만 쓴다. **띄우기 전에 nvidia-smi 로 비었는지 보고, GPU점유.md 에 적고, 승인을 받는다.**
-# 창(Claude 세션)과 떨어져 돌도록 setsid 로 띄운다. 기록은 results/chain_20261021.log
+# 터미널을 닫아도 계속 돌도록 setsid 로 띄운다. 기록은 results/chain_20261021.log
 #     setsid -f nohup bash src/chain_20261021.sh > /dev/null 2>&1
 cd /data/project/2026summer/defect-seg-benchmark/04_experiments/pose_transfer
-G=0,1,2,3,4,5,6,7     # 2026-10-23 인훈 씨가 서버를 빌려줌, 8장 사용 (임대윤 승인). 원래는 0~3
+G=0,1,2,3,4,5,6,7     # 2026-10-23 부터 8장 사용. 원래는 0~3
 A=results/aug_all_20261020
 L=results/long3000_20261020
 LOG=results/chain_20261021.log
